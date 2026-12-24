@@ -63,8 +63,8 @@ Once `pyenv` is installed, you can install a specific python version and
 use it for this project.
 
 ```bash
-pyenv install 3.10.14
-pyenv local 3.10.14
+pyenv install 3.11.18
+pyenv local 3.11.18
 ```
 
 This creates a `.python-version` file at the project root.
